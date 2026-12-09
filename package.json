@@ -1,0 +1,15 @@
+{
+  "name": "little-reporter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "초등학생 기사문 작성 및 AI 피드백 웹앱",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "openai": "^4.86.1"
+  }
+}
